@@ -107,3 +107,21 @@ repository**.
 * Provide the link to your public repository to your recruiter or hiring contact.
 * During the interview, you will be asked to show off your solution running and do an
   interactive code review. Be ready to share screen and have the project ready.
+
+# Local Run Steps
+### Uv Start server (Terminal 1)
+uv run server
+
+### Run tests (Terminal 2)
+python test\test_solution.py
+
+### Process exports
+uv run cli demo > demo.json
+uv run cli small > small.json
+uv run cli large > large.json
+
+### Validate JSON structure
+python -m json.tool demo.json
+
+### Get statistics
+python -c "import json; d=json.load(open('demo.json')); print('Patients:', len(d['patients'])); print('Total Records:', sum(d['totals'].values()))"

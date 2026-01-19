@@ -1,10 +1,11 @@
 [project]
 name = "carta-tech-assessment"
 version = "0.1.0"
-description = "Add your description here"
+description = "Healthcare data export processor"
 readme = "README.md"
 authors = [
-    { name = "Matthew Mazzanti", email = "matthew@carta.healthcare" }
+    { name = "Matthew Mazzanti", email = "matthew@carta.healthcare" },
+    { name = "Dawood Syed", email = "syeddawood9082@gmail.com" }
 ]
 requires-python = ">=3.13"
 dependencies = [
